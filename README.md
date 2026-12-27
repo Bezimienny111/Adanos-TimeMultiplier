@@ -37,3 +37,9 @@ Press **Ctrl + =** to toggle between normal speed and the chosen multiplier. In 
 Core automatically handles frame generation. Look for `TimeMultiplier` in `AdanosPlugins.log` to check the selected multiplier and the active update path. If installed, the FPS plugin also shows the active multiplier.
 
 To disable the plugin, close the game and append `.off` to the DLL name. For a source build, place the Adanos-Core repository beside this project and run `.\build.ps1` with Visual Studio 2022 x64 C++ tools and the Windows SDK installed.
+
+## Licencja / License
+
+Własny kod projektu udostępniamy na [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-TimeMultiplier/blob/main/LICENSE). [Kod źródłowy](https://github.com/Bezimienny111/Adanos-TimeMultiplier) jest dostępny na GitHubie. Wybierz tag zgodny z numerem wydania.
+
+Original project code is licensed under the [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-TimeMultiplier/blob/main/LICENSE). Get the [source code](https://github.com/Bezimienny111/Adanos-TimeMultiplier) from the tag matching your release.
